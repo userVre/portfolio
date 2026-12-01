@@ -1,0 +1,4 @@
+[
+  { "key": "clinic", "title": "Clinique dentaire Atlas Demo", "niche": "Dental clinic · Casablanca", "description": "A multilingual, mobile-first clinic concept centred on a simple appointment request.", "tags": ["Multilingual", "Appointment request", "Mobile-first"], "url": "/demos/clinic/", "imageOrMockup": "clinic", "isDemo": true },
+  { "key": "riad", "title": "Riad Demo Safran", "niche": "Guesthouse · Marrakech", "description": "A warm guesthouse concept with a direct stay request and a sense of place.", "tags": ["Direct enquiry", "Guesthouse", "Mobile-first"], "url": "/demos/riad/", "imageOrMockup": "riad", "isDemo": true }
+]

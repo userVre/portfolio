@@ -1,71 +1,878 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
+import type { CSSProperties } from "react";
 import { projects } from "./projects";
 
-const whatsApp = "https://wa.me/212650252897?text=Hi%20Ismail%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20project.";
+const whatsApp =
+  "https://wa.me/212650252897?text=Hi%20Ismail%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20project.";
+const email = "abismail2003@gmail.com";
+const github = "https://github.com/userVre";
 
-function Arrow() { return <span aria-hidden="true">↗</span>; }
+const ticker = [
+  "Websites",
+  "Web apps",
+  "Mobile apps",
+  "UI / UX",
+  "Ecommerce",
+  "Booking",
+  "Launch support",
+];
 
-function Character() {
-  return <div className="character" aria-label="Animated developer character" role="img">
-    <span className="character-shadow" />
-    <svg viewBox="0 0 430 500" aria-hidden="true">
-      <defs><radialGradient id="skin" cx="35%" cy="25%"><stop stopColor="#ffffff"/><stop offset=".62" stopColor="#e4e6eb"/><stop offset="1" stopColor="#9da3af"/></radialGradient><linearGradient id="shirt" x1="0" x2="1"><stop stopColor="#d9dce4"/><stop offset=".5" stopColor="#ffffff"/><stop offset="1" stopColor="#b6bbc7"/></linearGradient><linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#252a38"/><stop offset=".52" stopColor="#030407"/><stop offset="1" stopColor="#4a355f"/></linearGradient></defs>
-      <g className="body"><path d="M54 500c12-113 74-169 161-169s151 56 162 169H54Z" fill="url(#shirt)"/><path d="M84 487c19-69 61-111 131-111s112 42 132 111" fill="none" stroke="#858c9d" strokeWidth="3" opacity=".25"/></g>
-      <g className="face-turn"><path d="M176 301h78v80c-7 23-59 23-78 0v-80Z" fill="url(#skin)" stroke="#8b909c" strokeWidth="2"/><path d="M111 183c-22 7-33 25-28 48 4 22 20 32 37 29l-9-77Z" fill="url(#skin)"/><path d="M319 183c22 7 33 25 28 48-4 22-20 32-37 29l9-77Z" fill="url(#skin)"/><path d="M108 172c0-86 45-136 107-136 69 0 109 51 107 139l-8 88c-6 53-41 84-99 84s-92-31-99-84l-8-91Z" fill="url(#skin)" stroke="#8b909c" strokeWidth="2"/>
-      <path d="M109 189c-6-94 40-153 106-153 71 0 109 55 107 145-27-17-44-38-54-60-36 26-84 47-159 68Z" fill="url(#hair)"/><path d="M115 156c20-62 72-97 132-72 40 17 67 54 73 97-28-17-41-39-52-60-36 26-87 48-153 69Z" fill="#0b0c11" opacity=".72"/>
-      <path d="M145 209c15-9 33-9 46 0" fill="none" stroke="#13151d" strokeWidth="9" strokeLinecap="round"/><path d="M240 209c15-9 33-9 46 0" fill="none" stroke="#13151d" strokeWidth="9" strokeLinecap="round"/><g className="gaze gaze-left"><ellipse cx="168" cy="232" rx="20" ry="17" fill="#f9fbff"/><circle cx="168" cy="232" r="11" fill="#3f2a70"/><circle cx="171" cy="228" r="3" fill="#fff"/></g><g className="gaze gaze-right"><ellipse cx="263" cy="232" rx="20" ry="17" fill="#f9fbff"/><circle cx="263" cy="232" r="11" fill="#3f2a70"/><circle cx="266" cy="228" r="3" fill="#fff"/></g><path d="M202 252c-5 16-8 28-5 34 6 5 15 5 21 0" fill="none" stroke="#727989" strokeWidth="3" strokeLinecap="round"/><path d="M182 303c18 12 46 12 66 0" fill="none" stroke="#3d4250" strokeWidth="4" strokeLinecap="round"/>
-      <path d="M319 204c27 10 31 34 24 61" fill="none" stroke="#7259d6" strokeWidth="12" strokeLinecap="round"/><rect x="322" y="251" width="28" height="45" rx="11" fill="#7259d6"/><path d="M326 294c-4 18-20 29-43 29" fill="none" stroke="#7259d6" strokeWidth="6" strokeLinecap="round"/></g>
-    </svg>
-  </div>;
+const services = [
+  {
+    title: "Websites",
+    text: "Fast, responsive sites with a clear message and an interface people actually enjoy using.",
+    tag: "Presence",
+  },
+  {
+    title: "Web apps",
+    text: "Custom products — dashboards, booking, accounts, payments — built around how people really work.",
+    tag: "Product",
+  },
+  {
+    title: "Mobile apps",
+    text: "Android and iOS experiences that feel native, load quickly and keep the flow obvious.",
+    tag: "Mobile",
+  },
+  {
+    title: "Design systems",
+    text: "Type, colour, spacing and components — the details that make a product feel finished.",
+    tag: "Craft",
+  },
+];
+
+const steps = [
+  {
+    title: "Understand",
+    text: "We get clear on the product, the people using it and what actually matters. No guessing.",
+    tag: "Brief",
+  },
+  {
+    title: "Shape",
+    text: "The idea becomes a real interface: layout, motion, states. You see it before it is built.",
+    tag: "Design",
+  },
+  {
+    title: "Build",
+    text: "Clean, typed front-end and a back-end that holds up. Shipped in visible, working steps.",
+    tag: "Code",
+  },
+  {
+    title: "Launch",
+    text: "Tested on real devices, hosted, measured, and still supported once it is live.",
+    tag: "Go live",
+  },
+];
+
+const stack = [
+  "Next.js",
+  "React",
+  "TypeScript",
+  "Tailwind",
+  "Node",
+  "React Native",
+  "Supabase",
+  "Figma",
+  "SEO",
+  "Vercel",
+];
+
+const stats = [
+  { value: "4", suffix: "+", label: "Years building" },
+  { value: "3", suffix: "", label: "Live products" },
+  { value: "1", suffix: "", label: "Partner, start to finish" },
+  { value: "∞", suffix: "", label: "Attention to detail" },
+];
+
+const aboutText =
+  "I'm Ismail — an independent developer and designer in Morocco. For four years I've been learning by building: websites, web apps, mobile apps, and the small details that make a product feel alive. I design the interface, write the code, and stay around after launch.";
+
+const highlighted = new Set(["design", "code", "alive"]);
+
+function Arrow() {
+  return (
+    <span className="arrow" aria-hidden="true">
+      ↗
+    </span>
+  );
 }
 
-function ThemeButton() {
-  const [dark, setDark] = useState(false);
-  useEffect(() => { const saved = localStorage.getItem("ismail-theme"); const isDark = saved === "dark"; setDark(isDark); document.documentElement.dataset.theme = isDark ? "dark" : "light"; }, []);
-  function toggle() { const next = !dark; setDark(next); document.documentElement.dataset.theme = next ? "dark" : "light"; localStorage.setItem("ismail-theme", next ? "dark" : "light"); }
-  return <button className="theme-button" onClick={toggle} aria-label={dark ? "Use light mode" : "Use dark mode"}>{dark ? "☀" : "◐"}</button>;
+function styleDelay(ms: number): CSSProperties {
+  return { "--d": `${ms}ms` } as CSSProperties;
+}
+
+function Marquee({
+  items,
+  variant = "",
+  speed = "",
+}: {
+  items: string[];
+  variant?: string;
+  speed?: string;
+}) {
+  return (
+    <div className={`marquee ${variant} ${speed}`.trim()} aria-hidden="true">
+      <div className="marquee-track">
+        {[0, 1].map((copy) => (
+          <div className="marquee-group" key={copy}>
+            {items.map((item) => (
+              <span key={`${copy}-${item}`}>
+                {item}
+                <i>✦</i>
+              </span>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function Sticker() {
+  return (
+    <div className="hero-sticker" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <path id="sticker-path" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+        </defs>
+        <text>
+          <textPath href="#sticker-path">OPEN FOR WORK • OPEN FOR WORK • </textPath>
+        </text>
+      </svg>
+      <b>✦</b>
+    </div>
+  );
 }
 
 export default function Home() {
   const heroRef = useRef<HTMLElement>(null);
+  const dotRef = useRef<HTMLDivElement>(null);
+  const ringRef = useRef<HTMLDivElement>(null);
+  const labelRef = useRef<HTMLSpanElement>(null);
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [active, setActive] = useState("");
+  const [time, setTime] = useState("--:--");
+
   useEffect(() => {
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce) return;
-    const hero = heroRef.current;
-    const move = (event: MouseEvent) => {
-      if (!hero) return;
-      const box = hero.getBoundingClientRect();
-      const x = ((event.clientX - box.left) / box.width - .5);
-      const y = ((event.clientY - box.top) / box.height - .5);
-      hero.style.setProperty("--gaze-x", `${x * 10}px`);
-      hero.style.setProperty("--gaze-y", `${y * 7}px`);
-      // The face follows gently; keeping this small preserves a natural-looking pose.
-      hero.style.setProperty("--head-x", `${x * 13}px`);
-      hero.style.setProperty("--head-y", `${y * 7}px`);
-      hero.style.setProperty("--head-turn", `${x * 5}deg`);
+    const onScroll = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.documentElement.style.setProperty(
+        "--progress",
+        max > 0 ? (window.scrollY / max).toFixed(4) : "0"
+      );
+      setScrolled(window.scrollY > 20);
     };
-    window.addEventListener("pointermove", move, { passive: true });
-    return () => window.removeEventListener("pointermove", move);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, []);
-  useEffect(() => { const items = document.querySelectorAll<HTMLElement>(".reveal"); const observer = new IntersectionObserver((entries) => entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("is-visible"); observer.unobserve(entry.target); } }), { threshold: .12 }); items.forEach((item) => observer.observe(item)); return () => observer.disconnect(); }, []);
-  return <main>
-    <header className="site-header"><a href="#top" className="logo">IA<span>.</span></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></nav><ThemeButton /></header>
-    <section className="hero" id="top" ref={heroRef}>
-      <div className="grid-noise" /><span className="orb orb-one" /><span className="orb orb-two" />
-      <div className="hero-copy"><p className="availability"><i /> Available for freelance work</p><p className="kicker">Hello, I’m <strong>Ismail Abelouas</strong></p><h1>I build <em>websites,</em><br />web apps &amp; mobile apps.</h1><p className="intro">A freelance developer creating clear digital experiences from the first idea to the final screen.</p><div className="hero-actions"><a className="button primary" href={whatsApp} target="_blank" rel="noreferrer">Chat on WhatsApp <Arrow /></a><a className="button text-button" href="#work">See my work <Arrow /></a></div></div>
-      <div className="character-wrap"><Character /></div>
-      <a className="scroll-cue" href="#about">Scroll to explore <span>↓</span></a>
-    </section>
-    <section className="section about" id="about"><div className="section-label reveal"><span>01</span> About me</div><div className="about-copy reveal"><h2>A developer for the <i>whole</i> product.</h2><p>I create clear, responsive experiences for people and businesses. Whether you need a professional website, a custom web app, or a mobile app for iOS and Android, I can help take it from idea to working product.</p><a href="#contact" className="under-link">Let’s work together <Arrow /></a></div></section>
-    <section className="section services"><div className="section-label reveal"><span>02</span> What I build</div><div className="service-list">{[["Websites", "Professional, responsive websites with a clear purpose."], ["Web apps", "Custom web applications and useful online systems."], ["Mobile apps", "Android and iOS experiences designed for real users."], ["Product features", "Ecommerce, booking, login, payments, and more."]].map(([title, description], index) => <article className="service reveal" key={title} style={{ transitionDelay: `${index * 70}ms` }}><span>0{index + 1}</span><div><h3>{title}</h3><p>{description}</p></div><Arrow /></article>)}</div></section>
-    <section className="section work" id="work"><div className="work-head reveal"><div className="section-label"><span>03</span> Selected work</div><h2>Made to be<br /><i>used.</i></h2></div><div className="projects">{projects.map((project, index) => <article className={`project-card ${project.color} reveal`} key={project.name} style={{ transitionDelay: `${(index % 2) * 80}ms` }}><Link className="project-card-link" href={`/work/${project.slug}`} aria-label={`View ${project.name} project`}><div className="project-art" style={project.image ? { backgroundImage: `linear-gradient(0deg, rgba(8,16,28,.42), rgba(8,16,28,.04)), url(${project.image})` } : undefined}>{project.url && <span className="project-preview" aria-hidden="true"><iframe src={project.url} title="" tabIndex={-1} loading="lazy" /></span>}<span className="art-type">{project.kind}</span><strong>{project.name}</strong><span className="preview-hint">Live preview <Arrow /></span><span className="art-sphere" /></div><div className="project-body"><div><h3>{project.name}</h3><p>{project.text}</p></div><span className="project-link">View project <Arrow /></span></div></Link></article>)}</div></section>
-    <section className="section process"><div className="section-label reveal"><span>04</span> How I work</div><div className="process-content reveal"><h2>A clear path<br />from <i>idea</i> to launch.</h2><ol>{[["Understand", "We clarify the product, users, and what matters most."], ["Shape", "I turn the idea into a clear experience and interface."], ["Build", "I develop the product across the screens and features it needs."], ["Launch", "We review the final result and prepare it to go live."]].map(([title, text], index) => <li key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div></li>)}</ol></div></section>
-    <section className="section why-work" id="why-work"><div className="section-label reveal"><span>05</span> Why work with me</div><div className="why-work-content reveal"><p className="eyebrow">A thoughtful partner, from the first conversation to after launch.</p><h2>More than someone<br />who just <i>builds.</i></h2><div className="promise-grid">{[["Quick, clear replies", "You will not be left waiting. I keep communication direct and easy throughout the project."], ["Support after launch", "If something goes wrong after launch, I will work with you to get it fixed."], ["One partner for the full build", "From websites and web apps to iOS and Android apps, you can bring one idea to one person."], ["Business-minded decisions", "I help you make the right decisions for your business and the people using your product."]].map(([title, text], index) => <article className="promise" key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div></div></section>
-    <section className="section faq" id="faq"><div className="section-label reveal"><span>06</span> FAQ</div><div className="faq-content reveal"><h2>Good questions,<br /><i>clear answers.</i></h2><div className="faq-list">{[["How long does a project take?", "The timeline depends on the scope and complexity of your project. Once I understand what you need, I will give you a clear plan and timeline."], ["Do you handle both design and development?", "Yes. I can take care of both the design and the development, so your product stays consistent from the first idea to launch."], ["Can I update the website after it launches?", "Yes. You can update your content, and if something needs to be changed or fixed, I can help you with that too."], ["Do you provide hosting?", "Yes, I can provide and manage hosting so your website has a reliable place to live online."]].map(([question, answer], index) => <details className="faq-item" key={question}><summary><span>0{index + 1}</span><h3>{question}</h3><i aria-hidden="true">+</i></summary><div className="faq-answer"><p>{answer}</p></div></details>)}</div></div></section>
-    <section className="contact reveal" id="contact"><p className="section-label"><span>07</span> Contact</p><h2>Let’s build your<br /><i>next idea.</i></h2><p>Tell me what you have in mind. I’ll help you turn it into something people can use.</p><a className="button contact-button" href={whatsApp} target="_blank" rel="noreferrer">Chat with me on WhatsApp <Arrow /></a><div className="contact-links"><a href="mailto:abismail2003@gmail.com">abismail2003@gmail.com</a><a href="https://github.com/userVre" target="_blank" rel="noreferrer">GitHub <Arrow /></a></div></section>
-    <a className="whatsapp-float" href={whatsApp} target="_blank" rel="noreferrer" aria-label="Chat with Ismail on WhatsApp">◔</a>
-  </main>;
+
+  // Mobile menu: lock the page, close on Escape or when the desktop nav returns.
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMenuOpen(false);
+    };
+    const desktop = window.matchMedia("(min-width: 960px)");
+    const onBreakpoint = () => {
+      if (desktop.matches) setMenuOpen(false);
+    };
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", onKey, true);
+    desktop.addEventListener("change", onBreakpoint);
+    return () => {
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKey, true);
+      desktop.removeEventListener("change", onBreakpoint);
+    };
+  }, [menuOpen]);
+
+  // Which section is currently in the middle of the viewport.
+  useEffect(() => {
+    if (typeof IntersectionObserver === "undefined") return;
+    const sections = document.querySelectorAll<HTMLElement>("main section[id]");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) setActive(entry.target.id);
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const update = () =>
+      setTime(
+        new Intl.DateTimeFormat("en-GB", {
+          timeZone: "Africa/Casablanca",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false,
+        }).format(new Date())
+      );
+    update();
+    const id = window.setInterval(update, 30_000);
+    return () => window.clearInterval(id);
+  }, []);
+
+  // Custom cursor: a fast dot and a lagging ring.
+  useEffect(() => {
+    const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const dot = dotRef.current;
+    const ring = ringRef.current;
+    if (!fine || reduce || !dot || !ring) return;
+
+    const root = document.documentElement;
+    root.classList.add("cursor-custom");
+
+    const target = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
+    const dotPos = { ...target };
+    const ringPos = { ...target };
+
+    const onMove = (event: PointerEvent) => {
+      target.x = event.clientX;
+      target.y = event.clientY;
+    };
+
+    const onOver = (event: PointerEvent) => {
+      const element = event.target as HTMLElement | null;
+      const hit = element?.closest<HTMLElement>("a, button, [data-cursor]");
+      const mode = hit?.dataset.cursor ?? (hit ? "link" : "");
+      ring.dataset.mode = mode;
+      if (labelRef.current) {
+        labelRef.current.textContent = hit?.dataset.cursorLabel ?? "";
+      }
+    };
+
+    let frame = 0;
+    const loop = () => {
+      dotPos.x += (target.x - dotPos.x) * 0.45;
+      dotPos.y += (target.y - dotPos.y) * 0.45;
+      ringPos.x += (target.x - ringPos.x) * 0.16;
+      ringPos.y += (target.y - ringPos.y) * 0.16;
+      dot.style.translate = `${dotPos.x}px ${dotPos.y}px`;
+      ring.style.translate = `${ringPos.x}px ${ringPos.y}px`;
+      frame = requestAnimationFrame(loop);
+    };
+
+    loop();
+    window.addEventListener("pointermove", onMove, { passive: true });
+    document.addEventListener("pointerover", onOver, { passive: true });
+
+    return () => {
+      cancelAnimationFrame(frame);
+      root.classList.remove("cursor-custom");
+      window.removeEventListener("pointermove", onMove);
+      document.removeEventListener("pointerover", onOver);
+    };
+  }, []);
+
+  // Hero: pointer parallax for the floating shots.
+  useEffect(() => {
+    const hero = heroRef.current;
+    const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!hero || !fine || reduce) return;
+
+    const onMove = (event: PointerEvent) => {
+      const box = hero.getBoundingClientRect();
+      const x = (event.clientX - box.left) / box.width - 0.5;
+      const y = (event.clientY - box.top) / box.height - 0.5;
+      hero.style.setProperty("--px", x.toFixed(3));
+      hero.style.setProperty("--py", y.toFixed(3));
+    };
+
+    hero.addEventListener("pointermove", onMove, { passive: true });
+    return () => hero.removeEventListener("pointermove", onMove);
+  }, []);
+
+  // Magnetic buttons + card spotlight.
+  useEffect(() => {
+    const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!fine || reduce) return;
+
+    const cleanups: Array<() => void> = [];
+
+    document.querySelectorAll<HTMLElement>(".magnetic").forEach((button) => {
+      const move = (event: PointerEvent) => {
+        const box = button.getBoundingClientRect();
+        button.style.setProperty("--mx", `${(event.clientX - box.left - box.width / 2) * 0.16}px`);
+        button.style.setProperty("--my", `${(event.clientY - box.top - box.height / 2) * 0.24}px`);
+      };
+      const leave = () => {
+        button.style.setProperty("--mx", "0px");
+        button.style.setProperty("--my", "0px");
+      };
+      button.addEventListener("pointermove", move);
+      button.addEventListener("pointerleave", leave);
+      cleanups.push(() => {
+        button.removeEventListener("pointermove", move);
+        button.removeEventListener("pointerleave", leave);
+      });
+    });
+
+    document.querySelectorAll<HTMLElement>(".work-card").forEach((card) => {
+      const move = (event: PointerEvent) => {
+        const box = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${((event.clientX - box.left) / box.width) * 100}%`);
+        card.style.setProperty("--my", `${((event.clientY - box.top) / box.height) * 100}%`);
+      };
+      card.addEventListener("pointermove", move);
+      cleanups.push(() => card.removeEventListener("pointermove", move));
+    });
+
+    return () => cleanups.forEach((cleanup) => cleanup());
+  }, []);
+
+  // Reveal on scroll (movement only, never visibility).
+  useEffect(() => {
+    const items = document.querySelectorAll<HTMLElement>(".reveal, .reveal-words");
+    const observer = new IntersectionObserver(
+      (entries) =>
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        }),
+      { threshold: 0.12, rootMargin: "0px 0px -5% 0px" }
+    );
+    items.forEach((item) => observer.observe(item));
+    return () => observer.disconnect();
+  }, []);
+
+  // The page cannot scroll while the menu is open, so move to the section
+  // after the menu has closed and the scroll lock is lifted.
+  const goToSection = (id: string) => {
+    setMenuOpen(false);
+    window.setTimeout(() => {
+      document.getElementById(id)?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+      window.history.replaceState(null, "", `#${id}`);
+    }, 90);
+  };
+
+  const words = aboutText.split(" ");
+
+  return (
+    <>
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+      <div className="scroll-bar" aria-hidden="true" />
+      <div className="cursor-dot" ref={dotRef} aria-hidden="true" />
+      <div className="cursor-ring" ref={ringRef} aria-hidden="true">
+        <span className="cursor-label" ref={labelRef} />
+      </div>
+
+      <header className={`header ${scrolled ? "is-scrolled" : ""}`}>
+        <a className="brand" href="#top" aria-label="Ismail Abelouas — back to top">
+          <span className="brand-mark">IA</span>
+          <span className="brand-text">
+            Ismail Abelouas
+            <em>developer &amp; designer</em>
+          </span>
+        </a>
+
+        <nav className="nav" aria-label="Main navigation">
+          <a
+            href="#work"
+            className={active === "work" ? "is-active" : undefined}
+            aria-current={active === "work" ? "true" : undefined}
+          >
+            <span>01</span>Work
+          </a>
+          <a
+            href="#about"
+            className={active === "about" ? "is-active" : undefined}
+            aria-current={active === "about" ? "true" : undefined}
+          >
+            <span>02</span>About
+          </a>
+          <a
+            href="#services"
+            className={active === "services" ? "is-active" : undefined}
+            aria-current={active === "services" ? "true" : undefined}
+          >
+            <span>03</span>Services
+          </a>
+          <a
+            href="#contact"
+            className={active === "contact" ? "is-active" : undefined}
+            aria-current={active === "contact" ? "true" : undefined}
+          >
+            <span>04</span>Contact
+          </a>
+        </nav>
+
+        <div className="header-tools">
+          <a className="header-cta" href={whatsApp} target="_blank" rel="noreferrer">
+            Let&apos;s talk <Arrow />
+          </a>
+          <button
+            className={`menu-toggle ${menuOpen ? "is-open" : ""}`.trim()}
+            type="button"
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-menu"
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            <span />
+            <span />
+            <span />
+          </button>
+        </div>
+      </header>
+
+      <div
+        id="mobile-menu"
+        className={`mobile-menu ${menuOpen ? "is-open" : ""}`.trim()}
+        aria-hidden={!menuOpen}
+        inert={!menuOpen}
+      >
+        <nav className="mobile-nav" aria-label="Sections">
+          {[
+            ["work", "01", "Work"],
+            ["about", "02", "About"],
+            ["services", "03", "Services"],
+            ["process", "04", "Process"],
+            ["contact", "05", "Contact"],
+          ].map(([id, number, label]) => (
+            <a
+              key={id}
+              href={`#${id}`}
+              onClick={(event) => {
+                event.preventDefault();
+                goToSection(id);
+              }}
+            >
+              <span>{number}</span>
+              {label}
+            </a>
+          ))}
+        </nav>
+
+        <div className="mobile-menu-foot">
+          <a href={`mailto:${email}`}>{email}</a>
+          <a href={whatsApp} target="_blank" rel="noreferrer">
+            WhatsApp <Arrow />
+          </a>
+          <span>{time} — Casablanca · Open for work</span>
+        </div>
+      </div>
+
+      <main id="main">
+        <section className="hero" id="top" ref={heroRef}>
+          <div className="hero-aura" aria-hidden="true" />
+          <div className="hero-grid" aria-hidden="true" />
+
+          <div className="hero-inner">
+            <div className="hero-copy">
+              <p className="eyebrow">
+                <span>✦</span> Casablanca, Morocco — 33.57°N
+              </p>
+
+              <h1 className="hero-title">
+                <span className="hero-line">
+                  <span className="hero-word" style={styleDelay(80)}>
+                    I build
+                  </span>
+                </span>
+                <span className="hero-line">
+                  <span className="hero-word" style={styleDelay(200)}>
+                    things that
+                  </span>
+                </span>
+                <span className="hero-line">
+                  <span
+                    className="hero-word hero-word--serif"
+                    style={styleDelay(320)}
+                  >
+                    feel
+                  </span>{" "}
+                  <span
+                    className="hero-word hero-word--outline"
+                    style={styleDelay(400)}
+                  >
+                    alive.
+                  </span>
+                </span>
+              </h1>
+
+              <p className="hero-sub">
+                Independent developer and designer. Websites, web apps and mobile
+                apps — designed, built and launched by one person who cares about
+                the details.
+              </p>
+
+              <div className="hero-actions">
+                <a
+                  className="btn btn--lime magnetic"
+                  href={whatsApp}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Start a project <Arrow />
+                </a>
+                <a className="btn btn--ghost" href="#work">
+                  See the work <Arrow />
+                </a>
+              </div>
+
+              <ul className="hero-stats">
+                <li>
+                  <b>4+ yrs</b>
+                  <span>experience</span>
+                </li>
+                <li>
+                  <b>3</b>
+                  <span>live products</span>
+                </li>
+                <li>
+                  <b>1</b>
+                  <span>partner, end to end</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="hero-visual">
+              <span className="hero-art" aria-hidden="true">
+                <img src="/art/chrome-orb.jpg" alt="" loading="eager" decoding="async" />
+              </span>
+              <Sticker />
+              <figure className="hero-shot hero-shot--a">
+                <img
+                  src="/project-previews/qimma.webp"
+                  alt="Qimma studio website with a dark layout and lime highlights"
+                  width="1920"
+                  height="1080"
+                  loading="eager"
+                  decoding="async"
+                />
+              </figure>
+              <figure className="hero-shot hero-shot--b">
+                <img
+                  src="/project-previews/bunyan.webp"
+                  alt="Bunyan AI app builder landing page"
+                  width="1920"
+                  height="1080"
+                  loading="eager"
+                  decoding="async"
+                />
+              </figure>
+              <span className="hero-flag">
+                <i /> Available for new work
+              </span>
+            </div>
+          </div>
+
+          <a className="hero-scroll" href="#work" aria-label="Scroll to selected work">
+            <span>Scroll</span>
+            <i aria-hidden="true" />
+          </a>
+        </section>
+
+        <Marquee items={ticker} speed="marquee--slow" />
+
+        <section className="section work" id="work">
+          <div className="section-inner">
+            <div className="work-head">
+              <p className="eyebrow">
+                <span>01</span> Selected work
+              </p>
+              <h2 className="section-title reveal">
+                Three builds.
+                <br />
+                Zero <em>templates.</em>
+              </h2>
+              <p className="section-note reveal" style={styleDelay(80)}>
+                Live products I designed and shipped end to end — from the first
+                sketch to the last deploy.
+              </p>
+            </div>
+
+            <div className="work-stack">
+              {projects.map((project, index) => (
+                <article
+                  className={`work-card work-card--${project.theme} reveal`}
+                  key={project.slug}
+                  style={
+                    {
+                      ...styleDelay(index * 60),
+                      "--i": index,
+                    } as CSSProperties
+                  }
+                >
+                  <Link
+                    className="work-card-link"
+                    href={`/work/${project.slug}`}
+                    data-cursor="view"
+                    data-cursor-label="VIEW"
+                  >
+                    <div className="work-card-top">
+                      <span className="work-index">
+                        0{index + 1} — 0{projects.length}
+                      </span>
+                      <span className="work-kind">{project.kind}</span>
+                      <span>{project.year}</span>
+                    </div>
+
+                    <div className="work-card-body">
+                      <div className="work-copy">
+                        <h3>{project.name}</h3>
+                        <p>{project.overview}</p>
+                        <ul className="work-tags">
+                          {project.tags.map((tag) => (
+                            <li key={tag}>{tag}</li>
+                          ))}
+                        </ul>
+                        <span className="work-cta">
+                          View case <Arrow />
+                        </span>
+                      </div>
+
+                      <figure className="work-shot">
+                        <img
+                          src={project.preview}
+                          alt={`${project.name} interface preview`}
+                          width="1920"
+                          height="1080"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </figure>
+                    </div>
+                  </Link>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="section about" id="about">
+          <div className="section-inner about-grid">
+            <div>
+              <p className="eyebrow">
+                <span>02</span> About
+              </p>
+              <h2 className="section-title reveal">
+                One person.
+                <br />
+                <em>Full</em> build.
+              </h2>
+
+              <p className="about-text reveal-words">
+                {words.map((word, index) => {
+                  const clean = word.replace(/[^a-z]/gi, "").toLowerCase();
+                  const isHighlighted = highlighted.has(clean);
+                  return (
+                    <span
+                      className={`kw ${isHighlighted ? "kw--hl" : ""}`.trim()}
+                      key={`${word}-${index}`}
+                      style={{ "--d": `${index * 16}ms` } as CSSProperties}
+                    >
+                      {word}{" "}
+                    </span>
+                  );
+                })}
+              </p>
+
+              <a
+                className="about-link magnetic"
+                href={whatsApp}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Start a conversation <Arrow />
+              </a>
+            </div>
+
+            <div className="about-side">
+              <div className="stat-grid">
+                {stats.map((stat) => (
+                  <div className="stat" key={stat.label}>
+                    <b>
+                      {stat.value}
+                      <i>{stat.suffix}</i>
+                    </b>
+                    <span>{stat.label}</span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="chips">
+                {stack.map((item) => (
+                  <span key={item}>{item}</span>
+                ))}
+              </div>
+
+              <div className="now-card">
+                <div>
+                  <span>Local time</span>
+                  <strong>{time} — Casablanca</strong>
+                </div>
+                <em>Open for work</em>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="band" aria-label="How I work">
+          <div className="band-media" aria-hidden="true">
+            <img src="/art/chrome-band.jpg" alt="" loading="lazy" decoding="async" />
+          </div>
+          <div className="band-inner">
+            <p className="band-kicker">The way I work</p>
+            <p className="band-quote reveal">
+              Details are the difference between a product that works and one
+              that <em>feels</em> right.
+            </p>
+            <span className="band-meta">Ismail Abelouas — Casablanca, Morocco</span>
+          </div>
+        </section>
+
+        <section className="section services" id="services">
+          <div className="section-inner">
+            <div className="services-head">
+              <div>
+                <p className="eyebrow">
+                  <span>03</span> Services
+                </p>
+                <h2 className="section-title reveal">
+                  What I
+                  <br />
+                  <em>actually</em> do.
+                </h2>
+              </div>
+              <p className="section-note reveal" style={styleDelay(80)}>
+                Design and development under one roof. You get one person who can
+                take an idea from a sketch to a live product — and still pick up
+                the phone after launch.
+              </p>
+            </div>
+
+            <div className="service-list">
+              {services.map((service, index) => (
+                <article
+                  className="service reveal"
+                  key={service.title}
+                  style={styleDelay(index * 60)}
+                >
+                  <span className="service-number">0{index + 1}</span>
+                  <div className="service-main">
+                    <h3>{service.title}</h3>
+                    <p>{service.text}</p>
+                  </div>
+                  <span className="service-tag">{service.tag}</span>
+                  <span className="service-arrow" aria-hidden="true">
+                    <Arrow />
+                  </span>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="section process" id="process">
+          <div className="section-inner">
+            <div className="process-head">
+              <p className="eyebrow">
+                <span>04</span> Process
+              </p>
+              <h2 className="section-title reveal">
+                Idea to <em>live.</em>
+                <br />
+                No black boxes.
+              </h2>
+            </div>
+
+            <ol className="process-grid">
+              {steps.map((step, index) => (
+                <li className="step reveal" key={step.title} style={styleDelay(index * 80)}>
+                  <span className="step-num">0{index + 1}</span>
+                  <h3>{step.title}</h3>
+                  <p>{step.text}</p>
+                  <span className="step-tag">{step.tag}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <section className="contact" id="contact">
+          <div className="contact-glow" aria-hidden="true" />
+          <div className="contact-inner">
+            <p className="eyebrow">
+              <span>05</span> Contact
+            </p>
+            <h2 className="contact-title reveal">
+              Let&apos;s make
+              <br />
+              <em>it real.</em>
+            </h2>
+            <p className="contact-sub reveal" style={styleDelay(80)}>
+              Tell me the idea. I&apos;ll tell you how it gets built, what it
+              needs, and how long it takes.
+            </p>
+
+            <a
+              className="contact-mail magnetic"
+              href={`mailto:${email}`}
+              data-cursor="view"
+              data-cursor-label="MAIL"
+            >
+              {email} <Arrow />
+            </a>
+
+            <div className="contact-links">
+              <a href={whatsApp} target="_blank" rel="noreferrer">
+                WhatsApp <Arrow />
+              </a>
+              <a href={github} target="_blank" rel="noreferrer">
+                GitHub <Arrow />
+              </a>
+              <a href="#work">Selected work</a>
+            </div>
+
+            <div className="contact-meta">
+              <span>
+                Based in <b>Morocco</b>
+              </span>
+              <span>
+                Local time <b>{time}</b>
+              </span>
+              <span>
+                Replies <b>within a day</b>
+              </span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="footer">
+        <div className="footer-word" aria-hidden="true">
+          Abelouas
+        </div>
+        <div className="footer-row">
+          <span>© 2026 Ismail Abelouas</span>
+          <span>Designed &amp; built by me</span>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </footer>
+    </>
+  );
 }

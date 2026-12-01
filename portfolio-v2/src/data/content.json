@@ -1,0 +1,347 @@
+{
+  "en": {
+    "title": "Ismail Abelouas — Websites & apps in Casablanca",
+    "description": "Freelance web and app developer in Casablanca. Websites and apps for small businesses. Almost a year of experience.",
+    "nav": [
+      "Work",
+      "Services",
+      "Process",
+      "Contact"
+    ],
+    "available": "Available for new projects",
+    "headline": "I can build websites and apps.",
+    "subline": "Thoughtful digital experiences for small businesses, made to feel clear, considered and entirely yours.",
+    "mockup": "Free mockup of your homepage before you decide",
+    "quote": "Ask for a quote",
+    "see": "Explore the work",
+    "eyebrow": "Independent developer · Casablanca, Morocco",
+    "projectsLabel": "Selected concepts",
+    "projectsTitle": "A glimpse of what we could make.",
+    "projectsIntro": "Two original demo experiences, designed from the first screen to the first message.",
+    "clinic": "A calm first step towards a healthier smile. Explore a multilingual clinic experience, designed around the appointment request.",
+    "riad": "A slower kind of welcome. Explore a considered guesthouse experience, from the rooms to a direct stay request.",
+    "open": "Open the demo",
+    "demo": "DEMO / CONCEPT",
+    "clinicTitle": "Clinique dentaire Atlas Demo",
+    "riadTitle": "Riad Demo Safran",
+    "clinicTag": "Dental clinic · Casablanca",
+    "riadTag": "Guesthouse · Marrakech",
+    "servicesLabel": "What I do",
+    "servicesTitle": "Made for the way you work.",
+    "websites": "Websites",
+    "apps": "Apps",
+    "webBullets": [
+      "Business websites and landing pages",
+      "Quote and booking request forms",
+      "Clear layouts for phones and desktops",
+      "Multilingual experiences"
+    ],
+    "appBullets": [
+      "Web and mobile apps, case by case",
+      "Useful flows shaped around your business",
+      "Simple, approachable interfaces",
+      "A thoughtful starting point for your idea"
+    ],
+    "processLabel": "A clear way forward",
+    "processTitle": "From first conversation to launch.",
+    "steps": [
+      [
+        "We talk",
+        "We start with your business, your customers and what you need."
+      ],
+      [
+        "A free homepage mockup",
+        "See a direction for your homepage before you decide."
+      ],
+      [
+        "I build the full site",
+        "Your photos and words make it feel like your business."
+      ],
+      [
+        "Launch and stay in touch",
+        "I launch your site and stay available for small changes."
+      ]
+    ],
+    "faqLabel": "Good to know",
+    "faqTitle": "A few things you might be wondering.",
+    "faqs": [
+      [
+        "How do we get started?",
+        "Send me a message about your business and what you have in mind. We can take it from there."
+      ],
+      [
+        "What do you need from me?",
+        "A little context about your business, the people you serve, and any photos or text you would like to use."
+      ],
+      [
+        "What is the free mockup?",
+        "A first visual direction for your homepage, so you can picture how your site could feel before deciding."
+      ],
+      [
+        "Can my website be in more than one language?",
+        "Yes. We can shape the experience around the languages your customers use."
+      ],
+      [
+        "Can I ask for small changes after launch?",
+        "Yes. I stay available for small changes after the site goes live."
+      ]
+    ],
+    "contactLabel": "Let’s talk",
+    "contactTitle": "Tell me what you have in mind.",
+    "contactText": "A new idea, a site that needs a refresh, or just a question. My inbox is open.",
+    "location": "Based in Casablanca, Morocco",
+    "name": "Your name",
+    "business": "What does your business do?",
+    "message": "A little about your project",
+    "send": "Continue on WhatsApp",
+    "email": "Email me",
+    "footer": "Independent freelance web and app developer. Almost a year of experience.",
+    "clinicTags": [
+      "Multilingual",
+      "Appointment request",
+      "Mobile-first"
+    ],
+    "riadTags": [
+      "Guesthouse",
+      "Direct enquiry",
+      "Mobile-first"
+    ],
+    "clinicPreviewLine": "YOUR SMILE, OUR CARE",
+    "clinicPreviewTitle": "Gentle, considered care.",
+    "clinicPreviewCta": "REQUEST AN APPOINTMENT",
+    "riadPreviewLine": "A HIDEAWAY IN MARRAKECH",
+    "riadPreviewTitle": "Take your time.",
+    "riadPreviewCta": "DISCOVER THE RIAD",
+    "previewUrl": "CONCEPT PREVIEW"
+  },
+  "fr": {
+    "title": "Ismail Abelouas — Sites web et applications à Casablanca",
+    "description": "Développeur web et d’applications freelance à Casablanca. Des sites et des applications pour les petites entreprises. Presque un an d’expérience.",
+    "nav": [
+      "Projets",
+      "Services",
+      "Étapes",
+      "Contact"
+    ],
+    "available": "Disponible pour de nouveaux projets",
+    "headline": "Je peux créer votre site web et votre application.",
+    "subline": "Des expériences numériques claires et soignées, pensées pour les petites entreprises et leurs clients.",
+    "mockup": "Maquette gratuite de votre page d’accueil avant de décider",
+    "quote": "Demander un devis",
+    "see": "Voir les projets",
+    "eyebrow": "Développeur indépendant · Casablanca, Maroc",
+    "projectsLabel": "Projets de démonstration",
+    "projectsTitle": "Un aperçu de ce qu’on peut créer.",
+    "projectsIntro": "Deux expériences originales, de la première page au premier message.",
+    "clinic": "Un premier pas serein vers un sourire en bonne santé. Une expérience multilingue pensée autour de la demande de rendez-vous.",
+    "riad": "Une invitation à ralentir. Une expérience d’hébergement soignée, des chambres à la demande de séjour.",
+    "open": "Ouvrir la démo",
+    "demo": "DÉMO / CONCEPT",
+    "clinicTitle": "Clinique dentaire Atlas Demo",
+    "riadTitle": "Riad Demo Safran",
+    "clinicTag": "Clinique dentaire · Casablanca",
+    "riadTag": "Maison d’hôtes · Marrakech",
+    "servicesLabel": "Mes services",
+    "servicesTitle": "Adaptés à votre activité.",
+    "websites": "Sites web",
+    "apps": "Applications",
+    "webBullets": [
+      "Sites d’entreprise et pages d’accueil",
+      "Formulaires de devis ou de réservation",
+      "Mise en page claire sur mobile et ordinateur",
+      "Expériences en plusieurs langues"
+    ],
+    "appBullets": [
+      "Applications web et mobiles, au cas par cas",
+      "Parcours utiles, pensés pour votre activité",
+      "Interfaces simples et accessibles",
+      "Un point de départ soigné pour votre idée"
+    ],
+    "processLabel": "La suite, simplement",
+    "processTitle": "De notre premier échange au lancement.",
+    "steps": [
+      [
+        "On échange",
+        "On parle de votre activité, de vos clients et de vos besoins."
+      ],
+      [
+        "Une maquette gratuite",
+        "Découvrez une première piste pour votre page d’accueil, avant de décider."
+      ],
+      [
+        "Je réalise le site",
+        "Vos photos et vos textes lui donnent votre identité."
+      ],
+      [
+        "Lancement et suivi",
+        "Je mets le site en ligne et reste disponible pour de petits changements."
+      ]
+    ],
+    "faqLabel": "Bon à savoir",
+    "faqTitle": "Quelques réponses à vos questions.",
+    "faqs": [
+      [
+        "Comment commencer ?",
+        "Écrivez-moi quelques mots sur votre activité et votre idée. Nous pourrons en discuter."
+      ],
+      [
+        "De quoi avez-vous besoin ?",
+        "De quelques informations sur votre activité, vos clients, ainsi que les textes et photos que vous souhaitez partager."
+      ],
+      [
+        "Qu’est-ce qu’une maquette gratuite ?",
+        "Une première direction visuelle pour votre page d’accueil, pour imaginer le résultat avant de décider."
+      ],
+      [
+        "Le site peut-il être dans plusieurs langues ?",
+        "Oui. Nous pouvons adapter le site aux langues utilisées par vos clients."
+      ],
+      [
+        "Puis-je demander de petits changements après le lancement ?",
+        "Oui. Je reste disponible pour de petits changements après la mise en ligne."
+      ]
+    ],
+    "contactLabel": "Parlons de votre projet",
+    "contactTitle": "Racontez-moi votre idée.",
+    "contactText": "Une idée à lancer, un site à revoir ou une simple question : vous pouvez m’écrire.",
+    "location": "Basé à Casablanca, Maroc",
+    "name": "Votre nom",
+    "business": "Votre activité",
+    "message": "Quelques mots sur votre projet",
+    "send": "Continuer sur WhatsApp",
+    "email": "M’écrire par e-mail",
+    "footer": "Développeur web et d’applications freelance. Presque un an d’expérience.",
+    "clinicTags": [
+      "Multilingue",
+      "Demande de rendez-vous",
+      "Mobile d’abord"
+    ],
+    "riadTags": [
+      "Maison d’hôtes",
+      "Demande directe",
+      "Mobile d’abord"
+    ],
+    "clinicPreviewLine": "VOTRE SOURIRE, NOTRE ATTENTION",
+    "clinicPreviewTitle": "Un accueil tout en douceur.",
+    "clinicPreviewCta": "DEMANDER UN RENDEZ-VOUS",
+    "riadPreviewLine": "UN HAVRE À MARRAKECH",
+    "riadPreviewTitle": "Prenez le temps.",
+    "riadPreviewCta": "DÉCOUVRIR LE RIAD",
+    "previewUrl": "APERÇU DU CONCEPT"
+  },
+  "ar": {
+    "title": "إسماعيل أبلواس — مواقع وتطبيقات في الدار البيضاء",
+    "description": "مطور مستقل للمواقع والتطبيقات في الدار البيضاء. مواقع وتطبيقات للمشاريع الصغيرة. خبرة تقارب سنة.",
+    "nav": [
+      "الأعمال",
+      "الخدمات",
+      "الخطوات",
+      "تواصل"
+    ],
+    "available": "متاح لمشاريع جديدة",
+    "headline": "أستطيع تنفيذ موقعك وتطبيقك.",
+    "subline": "تجارب رقمية واضحة ومدروسة، مصممة للمشاريع الصغيرة وعملائها.",
+    "mockup": "تصميم مجاني لصفحتك الرئيسية قبل أن تقرر",
+    "quote": "اطلب عرض سعر",
+    "see": "اكتشف الأعمال",
+    "eyebrow": "مطور مستقل · الدار البيضاء، المغرب",
+    "projectsLabel": "نماذج تجريبية",
+    "projectsTitle": "لمحة عمّا يمكننا إنجازه.",
+    "projectsIntro": "تجربتان متكاملتان، من الصفحة الأولى حتى أول رسالة.",
+    "clinic": "خطوة هادئة نحو ابتسامة صحية. تجربة متعددة اللغات تتمحور حول طلب الموعد.",
+    "riad": "ضيافة تدعوك إلى التمهل. تجربة إقامة مدروسة، من الغرف إلى طلب الحجز.",
+    "open": "افتح النموذج",
+    "demo": "نموذج تجريبي",
+    "clinicTitle": "عيادة أطلس لطب الأسنان — نموذج تجريبي",
+    "riadTitle": "رياض زعفران — نموذج تجريبي",
+    "clinicTag": "عيادة أسنان · الدار البيضاء",
+    "riadTag": "دار ضيافة · مراكش",
+    "servicesLabel": "ما أقدمه",
+    "servicesTitle": "حلول تناسب طريقة عملك.",
+    "websites": "المواقع الإلكترونية",
+    "apps": "التطبيقات",
+    "webBullets": [
+      "مواقع الأعمال والصفحات التعريفية",
+      "نماذج طلب الأسعار أو الحجز",
+      "تصميم واضح للهاتف والحاسوب",
+      "تجارب بلغات متعددة"
+    ],
+    "appBullets": [
+      "تطبيقات الويب والهاتف، حسب الحاجة",
+      "مسارات مفيدة تناسب نشاطك",
+      "واجهات بسيطة وسهلة الاستخدام",
+      "بداية مدروسة لفكرتك"
+    ],
+    "processLabel": "خطوات واضحة",
+    "processTitle": "من أول حديث حتى إطلاق الموقع.",
+    "steps": [
+      [
+        "نتحدث",
+        "نتعرف على مشروعك وعملائك وما تحتاج إليه."
+      ],
+      [
+        "تصميم مجاني للصفحة الرئيسية",
+        "اطلع على تصور أولي لصفحتك الرئيسية قبل أن تقرر."
+      ],
+      [
+        "أنفذ الموقع كاملاً",
+        "تمنح صورك ونصوصك الموقع طابعه الخاص."
+      ],
+      [
+        "الإطلاق والتواصل",
+        "أطلق الموقع وأبقى متاحاً للتعديلات البسيطة."
+      ]
+    ],
+    "faqLabel": "معلومات مفيدة",
+    "faqTitle": "إجابات عن بعض أسئلتك.",
+    "faqs": [
+      [
+        "كيف نبدأ؟",
+        "أرسل لي رسالة عن مشروعك وفكرتك، ثم نكمل الحديث معاً."
+      ],
+      [
+        "ما المعلومات التي أحتاج إلى تقديمها؟",
+        "بعض التفاصيل عن نشاطك وعملائك، وأي صور أو نصوص تود استخدامها."
+      ],
+      [
+        "ما المقصود بالتصميم المجاني؟",
+        "تصور بصري أولي لصفحتك الرئيسية يساعدك على تخيل موقعك قبل اتخاذ القرار."
+      ],
+      [
+        "هل يمكن أن يكون الموقع بأكثر من لغة؟",
+        "نعم، يمكن تصميم التجربة باللغات التي يستخدمها عملاؤك."
+      ],
+      [
+        "هل يمكن طلب تعديلات بسيطة بعد الإطلاق؟",
+        "نعم، أبقى متاحاً لإجراء تعديلات بسيطة بعد إطلاق الموقع."
+      ]
+    ],
+    "contactLabel": "لنتحدث",
+    "contactTitle": "أخبرني بما تفكر فيه.",
+    "contactText": "فكرة جديدة أو موقع يحتاج إلى تحديث أو سؤال بسيط؛ يمكنك مراسلتي.",
+    "location": "مقيم في الدار البيضاء، المغرب",
+    "name": "اسمك",
+    "business": "ما طبيعة نشاطك؟",
+    "message": "أخبرني قليلاً عن مشروعك",
+    "send": "تابع عبر واتساب",
+    "email": "راسلني بالبريد الإلكتروني",
+    "footer": "مطور مستقل للمواقع والتطبيقات. خبرة تقارب سنة.",
+    "clinicTags": [
+      "متعدد اللغات",
+      "طلب موعد",
+      "أولوية للهاتف"
+    ],
+    "riadTags": [
+      "دار ضيافة",
+      "طلب مباشر",
+      "أولوية للهاتف"
+    ],
+    "clinicPreviewLine": "ابتسامتك موضع اهتمامنا",
+    "clinicPreviewTitle": "عناية واهتمام بكل هدوء.",
+    "clinicPreviewCta": "اطلب موعداً",
+    "riadPreviewLine": "ملاذ هادئ في مراكش",
+    "riadPreviewTitle": "تمهّل واستمتع بوقتك.",
+    "riadPreviewCta": "اكتشف الرياض",
+    "previewUrl": "معاينة تجريبية"
+  }
+}

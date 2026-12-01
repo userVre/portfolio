@@ -3,4 +3,7 @@ node_modules/
 out/
 *.tsbuildinfo
 .env*
-
+!.env.example
+outreach/gmail-credentials.json
+outreach/.refresh-token.txt
+outreach/sent-log.csv
